@@ -11,6 +11,7 @@ body{color:var(--ink);background:radial-gradient(ellipse at 3% 0%,#e2f3ff 0,tran
 .legal{background:linear-gradient(112deg,#edf6ff,#f0f1ff);border:1px solid #cbdcf9;border-left:5px solid #4969e5}.legal>summary{color:#273486;font-size:1.15rem;font-weight:760}.legal>summary small{float:right;font-size:.82rem;font-weight:620;line-height:1.7}.legal[open]>summary{margin-bottom:10px}.legal-intro{color:var(--muted);font-size:.95rem;margin-bottom:12px}.legal-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px}.legal-card{border:1px solid #ccdaf5;border-radius:10px;padding:12px;background:#fff}.legal-card h3{font-size:.9rem;color:#3b4f77;font-weight:650}.legal-card strong{font-variant-numeric:tabular-nums;display:block;font-size:clamp(1.22rem,2.3vw,1.6rem);color:#252a89;white-space:nowrap;margin:.23rem 0}.legal-card p{font-size:.83rem;color:var(--muted)}.legal-card.internal{background:#fff5df;border-color:#f3d59f}.legal-card.internal strong{color:#84480d}.legal-card.tax-rule{background:#e9f9f7;border-color:#bbebe3}.legal-card.tax-rule strong{color:#0d655d}.legal-sources{border-top:1px solid #d0ddfa;padding-top:10px}.legal-sources>summary{font-size:.92rem}.legal-sources ul{color:#2d4166;font-size:.92rem}
 .budget-results div:nth-child(2){background:#e5faf4;border-color:#b6eddf;color:#096154}.budget-results div:nth-child(3){background:#f2ecff;border-color:#dbcbff;color:#503295}.budget-results .lead{background:linear-gradient(118deg,#2a248d 0%,#4145c6 62%,#2454be 100%);border-color:#474cd2;color:#fff}.budget-results .lead small{color:#ebedff}.budget-shortfall{background:#fff1db;color:#743714}.example{margin-top:8px}
 @media(max-width:870px){.legal-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:565px){header{padding:14px}.legal-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.legal>summary small{font-size:.74rem}.legal-card{padding:9px}.legal-card h3{font-size:.83rem}}
+.budget-results .lead.shortfall{background:linear-gradient(118deg,#73331e,#903924);border-color:#903924}.budget-results .lead.shortfall small{color:#ffeadf}
 </style></head><body><main>
 <header><div class="kicker">公共工具 · 年度财务自查</div><h1>基金会合规自查</h1><p class="scope">适用于社会组织评估为 3A 及以上、无公开募捐资格的基金会。慈善组织认定情况待核实，本页暂按<strong>非公募、非慈善组织基金会</strong>口径核对。已认定为慈善组织的基金会请另查适用规定。先用资金池和项目金额做预算预检，需要时再用年度账表逐项核对。</p></header>
 <details class="pane legal" id="compliance">
@@ -219,14 +220,14 @@ function parsed(field){
  catch{field.setAttribute('aria-invalid','true');return {v:null,invalid:true};}
 }
 const capPlan=(d,r)=>d*r/(100n-r);
-function showBudgetCards(project=null,management=null){
+function showBudgetCards(project=null,management=null,shortfall=0n){
  const cards=[
-  ['年度可用运营费用合计',project===null?null:project+management,'项目运营费用 + 基金会管理费用'],
-  ['年度可用项目运营费用',project,'按各项目的内部运营费假设估算'],
+  shortfall>0n?['项目预算资金缺口',shortfall,'按计划直接支出和预计项目运营费用计算']:['年度可用运营费用合计',project===null?null:project+management,'项目运营费用 + 基金会管理费用'],
+  [shortfall>0n?'预计项目运营费用':'年度可用项目运营费用',project,shortfall>0n?'所需预算，并非可用金额':'按各项目的内部运营费假设估算'],
   ['年度可用基金会管理费用',management,year==='2026'?'2026 年按工资福利与行政办公费口径':'按管理费用上限及资金池余额预留']
  ];
  el('plan-cards').replaceChildren(...cards.map(([label,val,caption],i)=>{
-  const div=make('div','');if(i===0)div.className='lead';
+  const div=make('div','');if(i===0)div.className=shortfall>0n?'lead shortfall':'lead';
   div.append(make('h3',label),make('strong',val===null?'—':money(val)),make('small',caption));return div;
  }));
 }
@@ -257,11 +258,11 @@ function renderPlan(){
  if(remaining<0n){
   status.classList.add('budget-shortfall');
   const badge=make('span','资金不足');badge.className='badge flag';
-  status.replaceChildren(badge,document.createTextNode('项目支出与预计运营费合计缺 '+money(-remaining)+'；项目运营费仅为估算，不能全额使用，基金会费用暂不预留。'));
+  status.replaceChildren(badge,document.createTextNode('资金池无法覆盖全部项目预算，基金会费用暂不预留。'));
  }else{
   status.textContent='';status.hidden=true;
  }
- showBudgetCards(op,allowed);
+ showBudgetCards(op,allowed,remaining<0n?-remaining:0n);
  more.hidden=false;
  for(const [label,val] of [['项目直接支出',direct],['计划总支出',total],[pool.v>=total?'资金池剩余':'资金池缺口',pool.v>=total?pool.v-total:total-pool.v]]){
   breakdown.append(make('dt',label),make('dd',money(val)));
