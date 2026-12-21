@@ -5,19 +5,34 @@
 
 .presets{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.presets button{min-height:40px;padding:6px 10px;font-size:.88rem}.presets button[aria-pressed=true]{background:#245347;color:white;border-color:#245347}.year{border:0;padding:0;margin:0;min-width:0}.year legend{float:left;margin-right:8px;padding:0;line-height:40px}.budget-flow{margin-top:14px}.budget-flow .pane{margin:12px 0}.quick-label{font-size:.85rem;color:#51665d}.actual-check>summary{color:#214d40;font-size:1.12rem}.actual-check[open]>summary{margin-bottom:12px}.actual-check .pane{padding:14px 0;margin:0;border:0;border-radius:0;border-top:1px solid #dce5dd}.pool{display:grid;grid-template-columns:minmax(130px,240px) 1fr;gap:8px 14px;align-items:end}.pool input{max-width:260px}.project{border-top:1px solid #e0e8e1;padding:10px 0;display:grid;grid-template-columns:minmax(130px,240px) minmax(190px,1fr) auto;align-items:end;gap:6px 12px}.project .delete{min-height:40px}.project-output{grid-column:1/-1;font-size:.9rem;color:#496055}.project-output:empty{display:none}.project:last-child{border-bottom:1px solid #e0e8e1}.budget-results{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px}.budget-results div{border-radius:9px;padding:10px;background:#edf3ee;overflow-wrap:anywhere}.budget-results strong{display:block;font-size:1.14rem}.budget-results small{color:inherit}.budget-results .lead{background:#245347;color:white}.budget-note{margin-top:8px;color:#476157;font-size:.9rem}.budget-note .badge{margin-right:7px}.more-rate{margin-top:18px}.more-rate .presets{margin-top:7px}.primary{background:#245347;color:white;border-color:#245347}@media(max-width:600px){.pool{grid-template-columns:1fr}.project{grid-template-columns:1fr auto}.project .presets{grid-column:1/-1;grid-row:2}.project .delete{grid-column:2;grid-row:1}.pool input{max-width:none}.budget-results{grid-template-columns:repeat(2,minmax(0,1fr))}}@media print{details.actual-check[open]{display:block}details.actual-check:not([open]),.budget-flow .presets,.delete,.more-rate{display:none}}
 .budget-results{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}.budget-results div{padding:14px 16px;border:1px solid #d9e7df;background:#f3f7f4;display:flex;flex-direction:column;gap:5px}.budget-results .lead{grid-column:1/-1;display:grid;grid-template-columns:1fr auto;column-gap:16px;align-items:center;padding:18px 22px;background:#163f35;border-color:#163f35}.budget-results h3{font-size:1rem;line-height:1.38}.budget-results .lead h3{font-size:1.12rem}.budget-results strong{font-size:clamp(1.3rem,4vw,1.95rem);line-height:1.16;font-variant-numeric:tabular-nums}.budget-results .lead strong{font-size:clamp(2rem,5.2vw,3.6rem);grid-column:2;grid-row:1/3}.budget-results .lead small{color:#d2e8dd}.budget-more dl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 12px;font-size:.91rem;margin:8px 0}.budget-more dd{margin:0;font-variant-numeric:tabular-nums}.budget-more summary{font-size:.9rem}.budget-shortfall{background:#fff1db;color:#743714;padding:9px 12px;border-radius:8px}.budget-shortfall .badge{margin-right:7px}@media(max-width:600px){.budget-results .lead{display:flex;align-items:flex-start;padding:14px 16px}.budget-results div{padding:11px 12px}.budget-results h3{font-size:.9rem}}@media(max-width:345px){.budget-results{grid-template-columns:1fr}}
+
+:root{--ink:#162744;--indigo:#4136b6;--sky:#eaf5ff;--muted:#435878;--edge:#d7e4f8}
+body{color:var(--ink);background:radial-gradient(ellipse at 3% 0%,#e2f3ff 0,transparent 44rem),radial-gradient(ellipse at 100% 10%,#ece7ff 0,transparent 46rem),#f5f8ff}header{padding:20px 22px 16px;margin:0 0 14px;border:1px solid #c9dbfa;border-radius:18px;background:linear-gradient(114deg,#e1f3ff,#eef0ff 57%,#f4ebff)}header h1{color:#24226b}.kicker{display:inline-block;padding:3px 9px;border:1px solid #c7d5fc;border-radius:99px;background:#fff;color:#4140a7}.scope,.muted,small,footer,.budget-note,.quick-label,.project-output{color:var(--muted)}.pane{border-color:var(--edge);box-shadow:0 2px 8px #0a328008}input,select,button{border-color:#aebee3}button:hover:not(:disabled){background:#eef2ff;border-color:#705ad7}.primary,.presets button[aria-pressed=true]{background:var(--indigo);border-color:var(--indigo);color:#fff}.primary:hover:not(:disabled),.presets button[aria-pressed=true]:hover{background:#5142ca;color:#fff}a{color:#174caa}summary,.actual-check>summary{color:#30318a}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible{outline-color:#996018}.project,.project:last-child,.actual-check .pane{border-color:var(--edge)}
+.legal{background:linear-gradient(112deg,#edf6ff,#f0f1ff);border:1px solid #cbdcf9;border-left:5px solid #4969e5}.legal>summary{color:#273486;font-size:1.15rem;font-weight:760}.legal>summary small{float:right;font-size:.82rem;font-weight:620;line-height:1.7}.legal[open]>summary{margin-bottom:10px}.legal-intro{color:var(--muted);font-size:.95rem;margin-bottom:12px}.legal-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px}.legal-card{border:1px solid #ccdaf5;border-radius:10px;padding:12px;background:#fff}.legal-card h3{font-size:.9rem;color:#3b4f77;font-weight:650}.legal-card strong{font-variant-numeric:tabular-nums;display:block;font-size:clamp(1.22rem,2.3vw,1.6rem);color:#252a89;white-space:nowrap;margin:.23rem 0}.legal-card p{font-size:.83rem;color:var(--muted)}.legal-card.internal{background:#fff5df;border-color:#f3d59f}.legal-card.internal strong{color:#84480d}.legal-card.tax-rule{background:#e9f9f7;border-color:#bbebe3}.legal-card.tax-rule strong{color:#0d655d}.legal-sources{border-top:1px solid #d0ddfa;padding-top:10px}.legal-sources>summary{font-size:.92rem}.legal-sources ul{color:#2d4166;font-size:.92rem}
+.budget-results div:nth-child(2){background:#e5faf4;border-color:#b6eddf;color:#096154}.budget-results div:nth-child(3){background:#f2ecff;border-color:#dbcbff;color:#503295}.budget-results .lead{background:linear-gradient(118deg,#2a248d 0%,#4145c6 62%,#2454be 100%);border-color:#474cd2;color:#fff}.budget-results .lead small{color:#ebedff}.budget-shortfall{background:#fff1db;color:#743714}.example{margin-top:8px}
+@media(max-width:870px){.legal-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:565px){header{padding:14px}.legal-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.legal>summary small{font-size:.74rem}.legal-card{padding:9px}.legal-card h3{font-size:.83rem}}
 </style></head><body><main>
 <header><div class="kicker">公共工具 · 年度财务自查</div><h1>基金会合规自查</h1><p class="scope">适用于社会组织评估为 3A 及以上、无公开募捐资格的基金会。慈善组织认定情况待核实，本页暂按<strong>非公募、非慈善组织基金会</strong>口径核对。已认定为慈善组织的基金会请另查适用规定。先用资金池和项目金额做预算预检，需要时再用年度账表逐项核对。</p></header>
-<section class="pane rules" aria-labelledby="standards">
-<div class="row-head"><h2 id="standards">适用标准</h2><fieldset class="year presets" id="year-options"><legend>检查年度</legend><button type="button" data-year="2026" aria-pressed="true">2026 年</button><button type="button" data-year="2027" aria-pressed="false">2027 年</button></fieldset></div>
-<div class="grid"><article class="rule"><h3>年度公益支出下限</h3><strong>≥ 8%</strong><p id="publicBasis"></p><span id="publicLaw"></span></article>
-<article class="rule"><h3 id="capLabel">年度费用上限</h3><strong>≤ 10%</strong><p id="capBasis">占当年总支出</p><span id="capLaw"></span></article></div>
-<p class="tax"><strong>另外核查 · 公益性捐赠税前扣除资格</strong><br>无公开募捐资格口径：前两年分别核查公益慈善支出 <strong>≥ 8%</strong>、管理费 <strong>≤ 12%</strong>，另需有效的 3A 及以上评级等条件。这不是上方年度费用上限。<a href="https://www.mof.gov.cn/zcsjtsgb/gfxwj/202005/t20200513_3583799.htm" target="_blank" rel="noopener noreferrer">2020 年第 27 号公告第四条 <span aria-hidden="true">↗</span></a></p>
-</section>
+<details class="pane legal" id="compliance">
+<summary><span class="legal-noun">合规依据</span><small>5 项指标 · 法规原文</small></summary>
+<p class="legal-intro">以社会组织评估为 3A 及以上、无公开募捐资格的基金会为例。慈善组织认定待核实时，暂按非公募、非慈善组织基金会口径核对，并参考公益性捐赠税前扣除资格条件。</p>
+<div class="legal-grid">
+<article class="legal-card"><h3>年度公益支出</h3><strong>≥ 8%</strong><p id="publicBasis"></p></article>
+<article class="legal-card internal"><h3>项目运营费用</h3><strong id="legalRate">≤ 20%</strong><p>内部预算假设，可调整，非法定上限</p></article>
+<article class="legal-card"><h3>基金会管理费用</h3><strong>≤ 10%</strong><p id="capBasis"></p></article>
+<article class="legal-card tax-rule"><h3>税前扣除资格 · 管理费</h3><strong>≤ 12%</strong><p>无公募资格，前两年逐年核查</p></article>
+<article class="legal-card tax-rule"><h3>社会组织评级</h3><strong>3A 及以上</strong><p>资格条件之一，确认时须有效</p></article>
+</div>
+<details class="legal-sources"><summary>查看法规适用口径与官方原文</summary>
+<ul><li><a href="https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/201912/t20191218_1266622.html" target="_blank" rel="noopener noreferrer">国务院令第 400 号《基金会管理条例》第 29 条 <span aria-hidden="true">↗</span></a>：本页用于核对 2026 年度。非公募基金会应按上一年基金余额核对公益事业支出 8% 下限；工资福利和行政办公支出合计按当年总支出的 10% 上限核对。</li>
+<li><a href="https://www.beijing.gov.cn/zhengce/gwywj/202611/t20261116_4947019.html" target="_blank" rel="noopener noreferrer">国务院令第 848 号修订后的《基金会管理条例》第 46 条 <span aria-hidden="true">↗</span></a>：2027 年 1 月 1 日施行。非慈善组织基金会公益活动支出以此前一年年末净资产或前三年年末净资产均值为基数，最低 8%；管理费用不高于本年总支出的 10%。基金会年末净资产另有成立时法定注册资金底线。</li>
+<li><a href="https://www.mof.gov.cn/zcsjtsgb/gfxwj/202005/t20200513_3583799.htm" target="_blank" rel="noopener noreferrer">财政部、税务总局、民政部公告 2020 年第 27 号第四条 <span aria-hidden="true">↗</span></a>：无公开募捐资格的社会组织，在资格确认前两个年度应逐年核查公益慈善支出占上一年末净资产（或前三年年末净资产均值）至少 8%，管理费用占当年总支出不高于 12%。还需核实评估有效期、非营利组织免税资格、审计报告等条件，并查正式名单。本页面不作资格认定。</li><li>项目运营费比例为内部预算假设，不是法规上限；实际能否列入公益支出由适用的会计口径和项目用途决定。</li></ul>
+</details></details>
 
 <div class="budget-flow">
 <section class="pane" aria-labelledby="budget-heading">
-<h2 id="budget-heading">01　资金池与项目</h2>
-<p class="hint muted">填实际可动用资金和拟支出的项目金额。资金池已预填 200 万元作为示例，点金额按钮或直接修改。</p>
+<div class="row-head"><h2 id="budget-heading">01　资金池与项目</h2><fieldset class="year presets" id="year-options"><legend>检查年度</legend><button type="button" data-year="2026" aria-pressed="true">2026 年</button><button type="button" data-year="2027" aria-pressed="false">2027 年</button></fieldset></div>
+<p class="hint muted">填实际可动用资金和拟支出的项目金额。默认示例为 200 万元资金池、3 个项目各 10 万元，点金额按钮或直接修改。</p>
 <div class="pool">
 <label for="pool">年度可用资金池（元）<input id="pool" value="2000000" inputmode="decimal" autocomplete="off"></label>
 <div class="presets" id="pool-options" role="group" aria-label="资金池快捷金额"><button type="button" data-pool="1000000" aria-pressed="false">100 万</button><button type="button" data-pool="2000000" aria-pressed="true">200 万</button><button type="button" data-pool="3000000" aria-pressed="false">300 万</button></div>
@@ -25,8 +40,8 @@
 <h3 style="margin:16px 0 6px">项目捐赠 / 直接支出</h3>
 <p class="hint muted">填写每个项目计划对外捐赠或自营直接支出。不要填收到的捐赠，也不要把运营费重复计入。</p>
 <div id="projects"></div>
-<div class="tools"><button class="primary" id="add-project" type="button">＋ 添加项目</button><button id="plan-demo" type="button">试用示例</button><button id="plan-reset" type="button">恢复默认</button></div>
-<p id="plan-sample" class="example" hidden>已载入虚构项目。恢复默认可清空项目金额。</p>
+<div class="tools"><button class="primary" id="add-project" type="button">＋ 添加项目</button><button id="plan-demo" type="button">换一组示例</button><button id="plan-reset" type="button">恢复默认</button></div>
+<p id="plan-sample" class="example" hidden>已切换到另一组虚构项目。「恢复默认」可返回三个 10 万元项目。</p>
 <details class="more-rate"><summary>项目运营费假设：<span id="rate-label">20%</span>（非法定比例）</summary>
 <p class="muted">仅用于预算，按项目总支出的比例倒推。能否计入公益支出需由财务按实际用途确认。</p>
 <div class="presets" id="rate-options" role="group" aria-label="内部运营费预算假设"><button type="button" data-rate="0" aria-pressed="false">不计</button><button type="button" data-rate="10" aria-pressed="false">10%</button><button type="button" data-rate="20" aria-pressed="true">20% · 默认</button></div>
@@ -65,10 +80,7 @@
 <div id="resultList"></div><p id="announcer" class="sr" aria-live="polite"></p>
 <div class="tools"><button id="copy" type="button" disabled>复制结果</button><button id="print" type="button" disabled>打印 / 存为 PDF</button></div><small id="copied" role="status"></small></section>
 </details>
-<details class="pane legal"><summary>合规依据与法规原文</summary>
-<ul><li><a href="https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/201912/t20191218_1266622.html" target="_blank" rel="noopener noreferrer">国务院令第 400 号《基金会管理条例》第 29 条 <span aria-hidden="true">↗</span></a>：本页用于核对 2026 年度。非公募基金会应按上一年基金余额核对公益事业支出 8% 下限；工资福利和行政办公支出合计按当年总支出的 10% 上限核对。</li>
-<li><a href="https://www.beijing.gov.cn/zhengce/gwywj/202611/t20261116_4947019.html" target="_blank" rel="noopener noreferrer">国务院令第 848 号修订后的《基金会管理条例》第 46 条 <span aria-hidden="true">↗</span></a>：2027 年 1 月 1 日施行。非慈善组织基金会公益活动支出以此前一年年末净资产或前三年年末净资产均值为基数，最低 8%；管理费用不高于本年总支出的 10%。基金会年末净资产另有成立时法定注册资金底线。</li>
-<li><a href="https://www.mof.gov.cn/zcsjtsgb/gfxwj/202005/t20200513_3583799.htm" target="_blank" rel="noopener noreferrer">财政部、税务总局、民政部公告 2020 年第 27 号第四条 <span aria-hidden="true">↗</span></a>：无公开募捐资格的社会组织，在资格确认前两个年度应逐年核查公益慈善支出占上一年末净资产（或前三年年末净资产均值）至少 8%，管理费用占当年总支出不高于 12%。还需核实评估有效期、非营利组织免税资格、审计报告等条件，并查正式名单。本页面不作资格认定。</li></ul></details>
+
 <section class="pane guide"><h2>使用说明</h2><ol>
 <li>先核对基金会身份和适用年度。2026 年使用上一年基金余额，不要用可用资金或净资产代填。</li>
 <li>预算预检只需填资金池和项目金额。项目运营费默认按内部 20% 做情景估算，不是法规要求，也不能拿来补足实际公益支出。</li>
@@ -91,7 +103,6 @@ function amount(v,signed){
   return (BigInt(a)*100n+BigInt(b.padEnd(2,'0')))*(v.startsWith('-')?-1n:1n);
 }
 function make(tag,content){let e=document.createElement(tag);e.textContent=content;return e;}
-function link(holder,rule){let a=make('a',rule.tag+' ↗');a.href=rule.url;a.target='_blank';a.rel='noopener noreferrer';el(holder).replaceChildren(a);}
 const state={'2026':null,'2027':null};
 let year=+new Intl.DateTimeFormat('en',{year:'numeric',timeZone:'Asia/Shanghai'}).format(new Date())>=2027?'2027':'2026';
 let isDemo=false,output=[];
@@ -102,10 +113,9 @@ function setRule(){
   el('baseLabel').textContent=rule.base;
   el('publicLabel').textContent=rule.pub;
   el('expenseLabel').textContent=rule.expense;
-  el('capLabel').textContent=rule.cap;
+  el('capBasis').textContent=future?'管理费用占当年总支出':'工资福利与行政办公支出占当年总支出';
   el('reportYear').textContent='· '+year+' 年';
   el('extras').hidden=!future;
-  link('publicLaw',rule);link('capLaw',rule);
 }
 function getPublic(pub,base,avg){
   const key='公益支出 ≥ 8%';
@@ -218,7 +228,7 @@ function showBudgetCards(project=null,management=null){
 function renderPlan(){
  const pool=parsed(el('pool')); presetButtons(el('pool-options'),'data-pool',pool.v===null?'':pool.v/100n);
  if(pool.v!==null&&pool.v%100n)presetButtons(el('pool-options'),'data-pool','');
- el('rate-label').textContent=planRate+'%';presetButtons(el('rate-options'),'data-rate',planRate);
+ el('rate-label').textContent=planRate+'%';el('legalRate').textContent='≤ '+planRate+'%';presetButtons(el('rate-options'),'data-rate',planRate);
  el('plan-sample').hidden=!planSample;
  let any=false, invalid=pool.invalid, direct=0n, op=0n;
  for(const [i,row] of nodes().entries()){
@@ -260,10 +270,11 @@ el('add-project').onclick=()=>{planRow('',true);renderPlan();};
 function resetPlan(example){
  el('pool').value='2000000';planRate=20;planSample=example;
  el('projects').replaceChildren();
- for(const n of example?['70000','40000','20000']:[''])planRow(n);
+ for(const n of example?['70000','40000','20000']:['100000','100000','100000'])planRow(n);
  renderPlan();
 }
 el('plan-reset').onclick=()=>resetPlan(false);
 el('plan-demo').onclick=()=>resetPlan(true);
+el('compliance').addEventListener('toggle',()=>{if(!el('compliance').open)el('compliance').querySelector('details').open=false;});
 resetPlan(false);
 </script></body></html>
