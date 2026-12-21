@@ -1,1 +1,6 @@
+<% if (is_home() && (!page.current || page.current === 1)) { %>
+<aside id="home-tools" class="article-inner" aria-label="工具" style="margin:24px 0 0;padding:12px 18px;">
+  <a href="/tools/foundation-budget/" style="color:#245b9a;text-decoration:underline;">基金会合规自查</a>
+</aside>
+<% } %>
 <%- partial('_partial/archive', {pagination: 2, index: true}) %>
