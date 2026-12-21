@@ -1,18 +1,38 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>公益预算计算器</title>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>基金会合规自查｜3A 及以上</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f4f5ef;color:#172e28;font:16px/1.55 system-ui,sans-serif}main{max-width:1040px;margin:auto;padding:36px 22px 52px}h1,h2,p{margin:0}h1{font-size:clamp(2rem,6vw,3.8rem);letter-spacing:-.06em}h2{font-size:1.23rem;margin-bottom:12px}.kicker{color:#50685e;font-size:.8rem;letter-spacing:.13em;font-weight:700}header p{max-width:670px;margin:8px 0 22px;color:#51635c}.pane{background:#fff;border:1px solid #dce4dc;border-radius:16px;padding:20px;margin:14px 0}.inputs,.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.stats>div{border-radius:10px;background:#eff4ed;padding:12px;overflow-wrap:anywhere}.stats strong{display:block;font-size:1.3rem;font-variant-numeric:tabular-nums}.stats .major{color:white;background:#245347}.label,small{font-size:.87rem}.row{display:grid;grid-template-columns:2fr 1fr 1.3fr auto;gap:10px;align-items:end;margin:12px 0}.row input,.row select{width:100%}label{display:block;font-size:.89rem}input,select,button{font:inherit;color:inherit}input,select{display:block;width:100%;margin-top:4px;border:1px solid #a9b9ae;border-radius:8px;padding:8px;background:white;min-width:0}button{border:1px solid #a9b9ae;border-radius:8px;padding:8px 12px;background:white;cursor:pointer}button.primary{background:#245347;color:white;border-color:#245347}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #a8611e;outline-offset:2px}.tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.muted{color:#51635c}.notice{margin-top:12px;padding:10px;background:#edf3eb;border-radius:8px}.warning{background:#fff0db;color:#70370d}.table{overflow:auto}table{border-collapse:collapse;width:100%;text-align:right;white-space:nowrap}th,td{padding:8px;border-bottom:1px solid #dce4dc}th:first-child,td:first-child{text-align:left}.bar{display:flex;height:12px;border-radius:12px;background:#e5ebe5;overflow:hidden;margin-top:12px}.bar span:nth-child(1){background:#457a65}.bar span:nth-child(2){background:#6f8ca8}.bar span:nth-child(3){background:#c18b4b}details{padding:10px 0}summary{cursor:pointer;font-weight:700}footer{font-size:.85rem;color:#51635c}@media(max-width:630px){main{padding:22px 12px}.pane{padding:14px}.inputs,.stats,.row{grid-template-columns:repeat(2,minmax(0,1fr))}.row button{justify-self:start}}@media print{body{background:#fff}.edit,.tools,details{display:none}main{padding:0}.pane{break-inside:avoid}}
+.legal{background:#f1f6fa;border-left:4px solid #2b6589}.legal h2{color:#193e56}.legal-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px;margin:14px 0}.legal-grid>div{background:white;border:1px solid #cedce7;border-radius:10px;padding:10px}.legal-grid strong{display:block;color:#163e55;font-size:1.25rem}.legal ul,.guide ol,.guide ul{padding-left:1.35rem}.legal li,.guide li{margin:.48rem 0}.guide h3{font-size:1rem;margin-bottom:4px}a{color:#175879;text-underline-offset:3px}a:focus-visible,summary:focus-visible{outline:2px solid #a8611e;outline-offset:2px}@media(max-width:770px){.legal-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media print{.legal details{display:block}}
 </style></head><body><main>
-<header><div class="kicker">公共工具 / 预算测算</div><h1>公益预算计算器</h1><p>先列出公益项目的直接支出，再测算项目运营费、机构管理费和资金余缺。示例为虚构数据；输入不上传、不自动保存。金额单位为人民币元。</p></header>
+<header><div class="kicker">公共工具 / 合规自查</div><h1>基金会合规自查</h1><p>面向社会组织评估等级为 3A 及以上的基金会。测算项目运营费、基金会管理费与资金余缺，再按法规逐项复核。示例均为虚构数据；输入不上传、不自动保存。</p></header>
+<section class="pane legal" aria-labelledby="legal"><h2 id="legal">合规依据</h2><p>假设基金会的社会组织评估等级为 3A 或以上，<strong>慈善组织认定情况待核实</strong>。本工具暂按<strong>非公募、非慈善组织基金会</strong>口径从严测算，并参考公益性捐赠税前扣除资格条件。若已认定为慈善组织或具有公开募捐资格，请另行核实适用口径。</p>
+<div class="legal-grid">
+<div><small>公益支出比例</small><strong>≥8%</strong><small>基数随规则及年度而异</small></div>
+<div><small>项目运营费用</small><strong>≤20%</strong><small>默认内部标准，可调整</small></div>
+<div><small>基金会管理费</small><strong>≤10%</strong><small>从严预算，新条例另有规定</small></div>
+<div><small>税前扣除管理费</small><strong>≤12%</strong><small>无公募资格，前两年逐年核查</small></div>
+<div><small>社会组织评估</small><strong>3A 及以上</strong><small>资格条件之一，确认时须有效</small></div></div>
+<details open><summary>法规原文与适用口径</summary><ul>
+<li><strong>截至 2026 年 12 月 31 日：</strong><a href="https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/201912/t20191218_1266622.html">《基金会管理条例》（国务院令第 400 号）第 29 条原文</a>。非公募基金会的公益事业支出不低于上一年基金余额的 8%；工作人员工资福利与行政办公支出不超过当年总支出的 10%。本页的净资产试算和 10% 管理费预算不能代替该条的基数和费用核算。</li>
+<li><strong>自 2027 年 1 月 1 日起：</strong><a href="https://www.beijing.gov.cn/zhengce/gwywj/202611/t20261116_4947019.html">修订后的《基金会管理条例》（国务院令第 848 号）第 46 条原文</a>。非慈善组织基金会的公益活动支出不低于上年末净资产的 8%，或前三年年末净资产平均数额的 8%；管理费用不超过当年总支出的 10%。年末净资产还不得低于设立登记时法定注册资金标准。计算器默认按上年末净资产比较；资金池余额不等于年末净资产。</li>
+<li><strong>捐赠税前扣除资格：</strong><a href="https://www.mof.gov.cn/zcsjtsgb/gfxwj/202005/t20200513_3583799.htm">财政部、税务总局、民政部公告 2020 年第 27 号第四条原文</a>。无公开募捐资格的社会组织，前两个年度须分别核查：公益慈善支出至少为上年末净资产的 8%（可采用前三年末净资产平均数），管理费用不高于当年总支出的 12%。评估结果须为 3A 及以上且在资格确认时有效。还有免税资格、审计及其他条件；本页不作资格认定。</li>
+<li><strong>20% 项目运营费：</strong>仅为默认内部标准，不是法定比例。能否计入公益支出取决于实际用途和适用会计口径，不能把理论额度计为已发生支出。</li>
+</ul></details></section>
 <section class="pane edit" aria-labelledby="inputs"><h2 id="inputs">01　预算输入</h2><div class="inputs">
-<label>年度可用资金<input id="fund" inputmode="numeric" autocomplete="off"></label><label>上年末净资产（选填）<input id="assets" inputmode="numeric" autocomplete="off"></label><label>项目运营费控制比例（%）<input id="rate" inputmode="decimal" autocomplete="off"></label><label>机构管理费测算比例（%）<input id="management" inputmode="decimal" autocomplete="off"></label><label>公益支出比较目标（%）<input id="goal" inputmode="decimal" autocomplete="off"></label>
-</div><small class="muted">比例均为可调整的情景参数，不代表你的机构适用的法定比例。</small></section>
+<label>年度可用资金<input id="fund" inputmode="numeric" autocomplete="off"></label><label>上年末净资产（选填）<input id="assets" inputmode="numeric" autocomplete="off"></label><label>项目运营费控制比例（%）<input id="rate" inputmode="decimal" autocomplete="off"></label><label>基金会管理费预算比例（%）<input id="management" readonly></label><label>公益支出比较目标（%）<input id="goal" readonly></label>
+</div><small class="muted">金额单位：人民币元。项目运营费比例可调整；10% 管理费和 8% 公益支出为本页所列口径下的预算比较值。</small></section>
 <section class="pane edit"><h2>02　公益项目</h2><div id="rows"></div><div class="tools"><button id="add" class="primary" type="button">添加项目</button><button id="reset" type="button">恢复虚构示例</button></div></section>
 <section class="pane"><h2>03　测算结果</h2><div class="stats" id="cards"></div><div class="bar" id="bar" aria-hidden="true"></div><p id="status" class="notice" role="status"></p><p id="comparison" class="muted"></p></section>
 <section class="pane"><h2>04　项目明细</h2><div class="table" tabindex="0" aria-label="项目明细，可横向滚动"><table><thead><tr><th scope="col">项目</th><th scope="col">直接支出</th><th scope="col">运营费上限</th><th scope="col">项目合计</th></tr></thead><tbody id="detail"></tbody></table></div><div class="tools"><button id="copy" type="button">复制汇总</button><button id="export" type="button">下载 CSV</button><button id="print" type="button">打印 / 存为 PDF</button></div><small id="feedback" role="status"></small>
 <details><summary>查看公式</summary><p>项目运营费＝直接支出 × 比例 ÷（1－比例）。机构管理费＝所有项目合计 × 管理费比例 ÷（1－管理费比例）。两项上限均向下取整到元。资金不足也保留理论结果，不自动调整项目预算。</p></details></section>
 <footer>仅用于预算情景比较，不是法律、税务或审计结论。理论额度不是可支付金额；请另行核实费用归类、限定用途资金、已发生支出和适用规则。</footer>
-</main><script>
+<section class="pane guide" aria-labelledby="guide"><h2 id="guide">05　使用说明与核对清单</h2><ol>
+<li><strong>先查身份与年度。</strong>核对慈善组织认定、公开募捐资格、评估有效期和适用年度；未核实前按上述假设估算。3A 并不等于已经取得捐赠税前扣除资格。</li>
+<li><strong>资金与净资产分开填。</strong>年度可用资金按实可动用金额填写；上年末净资产从财务报表取数。按项目填预计直接公益支出，不把运营费重复填为直接支出。</li>
+<li><strong>先看缺口，再看理论上限。</strong>项目运营费按项目总支出比例倒推，管理费按年度总支出比例倒推，均向下取整到元。未获授权的限定用途资金、已发生费用及不可动用资金，应另行与财务核对。</li>
+<li><strong>拿实际账来复核。</strong>2026 年度按旧条例另核上一年基金余额及工资福利、行政办公支出；2027 年及以后按新条例核实际公益活动支出、实际管理费用与年末净资产底线。若选用前三年平均基数，请按适用条款另算。本页不把理论预计标记为达标。</li>
+<li><strong>再单独核查税前扣除资格。</strong>用前两个年度的财务和审计资料逐年比较 8% 与 12%，查有效评级、非营利组织免税资格及其他条件，并以有权部门公布的资格名单和有效期为准。</li>
+</ol></section></main><script>
 "use strict";
 const el=id=>document.getElementById(id), nf=new Intl.NumberFormat('zh-CN'), yuan=x=>'¥'+nf.format(x);
 const text=(tag,s)=>{const x=document.createElement(tag);x.textContent=s;return x};
@@ -36,7 +56,7 @@ const vals=[x.p,x.g,x.o,x.c,x.t,balance];names.forEach((n,i)=>{const card=docume
 if(x.t)for(const n of [x.d,x.p,x.g]){const s=document.createElement('span');s.style.width=String(Number(n)*100/Number(x.t))+'%';el('bar').append(s)}
 if(balance<0n)message.classList.add('warning');
 message.textContent=x.d>f?'仅直接支出已超过资金池 '+yuan(x.d-f)+'；按理论预算合计缺口 '+yuan(-balance)+'。':balance<0n?'按理论上限安排，资金缺口 '+yuan(-balance)+'。':x.t===0n?'尚无非零项目支出。':'按此情景支出后，资金池余额 '+yuan(balance)+'。这不是年末净资产。';
-el('comparison').textContent=a?'按输入净资产：填写的直接支出占 '+(Number(x.d)*100/Number(a)).toFixed(2)+'%；加上假设项目运营费后占 '+(Number(x.c)*100/Number(a)).toFixed(2)+'%。比较目标 '+Number(q)/100+'%。假设支出不是实际发生额。':'未提供正数的上年末净资产，不比较公益支出比例。';
+el('comparison').textContent=a?'按输入净资产：填写的直接支出占 '+(Number(x.d)*100/Number(a)).toFixed(2)+'%；加上假设项目运营费后占 '+(Number(x.c)*100/Number(a)).toFixed(2)+'%。比较目标 '+Number(q)/100+'%。仅为情景比较，实际达标待核实。':'未提供正数的上年末净资产，不比较公益支出比例。';
 function line(rs,last=false){const tr=document.createElement('tr');rs.forEach((v,i)=>{const cell=text(i===0?'th':'td',v);if(i===0)cell.scope='row';tr.append(cell)});if(last)tr.style.fontWeight='bold';el('detail').append(tr)}
 rows.forEach((row,i)=>line([row.name,yuan(row.d),yuan(x.ps[i]),yuan(row.d+x.ps[i])]));
 line(['合计',yuan(x.d),yuan(x.p),yuan(x.c)],true);
