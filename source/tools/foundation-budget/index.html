@@ -49,7 +49,7 @@ body{color:var(--ink);background:radial-gradient(ellipse at 3% 0%,#e2f3ff 0,tran
 </section>
 <section class="pane" aria-labelledby="plan-results">
 <h2 id="plan-results">02　年度可用运营费用</h2>
-<p class="muted hint">按本次预算估算，未扣除已发生费用，不等于可直接支付的金额。</p>
+<p class="muted hint">金额显示为整数元。按本次预算估算，未扣除已发生费用，不等于可直接支付的金额。</p>
 <div class="budget-results" id="plan-cards"></div>
 <p id="plan-status" class="budget-note" role="status"></p>
 <details id="budget-more" class="budget-more" hidden><summary>查看资金池明细和测算口径</summary>
@@ -77,6 +77,7 @@ body{color:var(--ink);background:radial-gradient(ellipse at 3% 0%,#e2f3ff 0,tran
 <p id="error" class="error" hidden></p>
 <div class="tools"><button id="demo" type="button">试用示例</button><button id="clear" type="button">清空金额</button></div></section>
 <section class="pane" aria-labelledby="results"><h2 id="results">逐项结果 <small id="reportYear"></small></h2>
+<p class="hint muted">金额和比例以整数显示，达标判断仍按未取整的数据。</p>
 <div id="resultList"></div><p id="announcer" class="sr" aria-live="polite"></p>
 <div class="tools"><button id="copy" type="button" disabled>复制结果</button><button id="print" type="button" disabled>打印 / 存为 PDF</button></div><small id="copied" role="status"></small></section>
 </details>
@@ -91,10 +92,14 @@ body{color:var(--ink);background:radial-gradient(ellipse at 3% 0%,#e2f3ff 0,tran
 const el=id=>document.getElementById(id), ids=['base','public','total','expense','average','ending','floor'];
 const law={2026:{url:"https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/201912/t20191218_1266622.html",tag:'国务院令第 400 号 · 第 29 条',base:'上一年基金余额',pub:'当年公益事业支出',expense:'当年工资福利与行政办公支出合计',cap:'工资福利与行政办公支出上限'},2027:{url:"https://www.beijing.gov.cn/zhengce/gwywj/202611/t20261116_4947019.html",tag:'国务院令第 848 号 · 第 46 条',base:'上年末净资产',pub:'当年公益活动支出',expense:'当年管理费用',cap:'管理费用上限'}};
 const nf=new Intl.NumberFormat('zh-CN');
-const money=n=>(n<0n?'−':'')+'¥'+nf.format((n<0n?-n:n)/100n)+((n<0n?-n:n)%100n?'.'+String((n<0n?-n:n)%100n).padStart(2,'0'):'');
+const money=n=>{
+ const magnitude=n<0n?-n:n;
+ if(magnitude>0n&&magnitude<100n)return n<0n?'负值，不足 ¥1':'不到 ¥1';
+ return (n<0n?'−':'')+'¥'+nf.format(magnitude/100n);
+};
 function ratio(p,q){
-  const b=(p*1000000n+q/2n)/q;
-  return (b*q===p*1000000n?'':'约 ')+String(b/10000n)+'.'+String(b%10000n).padStart(4,'0').replace(/0{1,2}$/,'')+'%';
+ const scaled=p*100n, rounded=(scaled+q/2n)/q;
+ return (rounded*q===scaled?'':'约 ')+String(rounded)+'%';
 }
 function amount(v,signed){
   v=v.trim();if(!v)return null;
