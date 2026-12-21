@@ -2,15 +2,43 @@
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>基金会年度合规自查｜3A 及以上</title>
 <style>
 *{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:#f3f5f0;color:#172e28;font:16px/1.55 system-ui,sans-serif}main{max-width:1000px;margin:auto;padding:32px 20px 48px}h1,h2,h3,p{margin:0}h1{font-size:clamp(2rem,6vw,3.35rem);letter-spacing:-.05em;line-height:1.15;margin:8px 0 12px}h2{font-size:1.18rem;margin-bottom:10px}h3{font-size:1rem}.kicker{color:#416757;font-weight:750;font-size:.82rem;letter-spacing:.09em}.muted,small{color:#51665d}.scope{max-width:740px}.pane{background:white;border:1px solid #dbe4dc;border-radius:16px;padding:20px;margin:14px 0}.rules{background:#e9f1ea;border-color:#d3e2d6}.row-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px}.row-head h2{margin:0}.year{display:flex;align-items:center;gap:8px;font-size:.9rem;font-weight:650}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.rule{background:#fff;border:1px solid #d8e4d9;border-radius:12px;padding:12px 14px}.rule strong{display:block;color:#174b3d;font-size:1.85rem;font-variant-numeric:tabular-nums;line-height:1.1;margin:4px 0}.rule p,.rule a{font-size:.9rem}.rule a{display:inline-block;margin-top:5px}.tax{border-top:1px solid #cbdccf;margin-top:12px;padding-top:10px;font-size:.9rem}.tax strong{color:#224f41}label{display:block;font-size:.92rem;font-weight:620}input,select,button{font:inherit;color:inherit}input,select{background:white;border:1px solid #9eafa4;border-radius:8px;padding:9px 10px;min-width:0}input{display:block;width:100%;margin-top:4px;font-variant-numeric:tabular-nums}input::placeholder{color:#61736a}button{border:1px solid #a7b9ad;border-radius:8px;background:white;cursor:pointer;padding:8px 12px}button:disabled{cursor:not-allowed;opacity:.6}a{color:#155777;text-underline-offset:3px}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #ad6828;outline-offset:2px}details{margin-top:12px}summary{cursor:pointer;font-weight:700;color:#214d40}details p{margin:8px 0}.details-grid{margin-top:10px}.tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.hint{font-size:.88rem;margin:0 0 12px}.badge{display:inline-block;padding:3px 8px;border-radius:20px;font-size:.82rem;font-weight:750;background:#eef1ef;color:#455c51}.badge.ok{background:#e1f1e6;color:#175538}.badge.flag{background:#ffecd9;color:#793c15}.result{border-top:1px solid #e0e8e1;padding:10px 0}.result:last-child{padding-bottom:0}.result div{display:flex;align-items:center;flex-wrap:wrap;gap:8px}.result p{margin-top:4px;font-size:.93rem;color:#465f55}.error{color:#8b301d;margin-top:8px}.example{background:#fff1db;color:#743714;border-radius:7px;padding:7px 9px;margin-bottom:10px}.guide li,.legal li{margin:.42rem 0}.guide ol,.legal ul{padding-left:1.4rem}.legal{background:#f1f6fa;border-left:4px solid #2b6589}.legal>summary{color:#193e56;font-size:1.15rem}footer{font-size:.86rem;color:#51665d}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}@media(max-width:565px){main{padding:23px 12px 36px}.pane{padding:14px}.grid.amounts{grid-template-columns:1fr}.rule{padding:10px}.rule strong{font-size:1.48rem}}@media(max-width:345px){.grid{grid-template-columns:1fr}}@media print{main{padding:0}body{background:#fff}.tools,.guide,.legal,.extras{display:none}.pane{break-inside:avoid}}
+
+.presets{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.presets button{min-height:40px;padding:6px 10px;font-size:.88rem}.presets button[aria-pressed=true]{background:#245347;color:white;border-color:#245347}.year{border:0;padding:0;margin:0;min-width:0}.year legend{float:left;margin-right:8px;padding:0;line-height:40px}.budget-flow{margin-top:14px}.budget-flow .pane{margin:12px 0}.quick-label{font-size:.85rem;color:#51665d}.actual-check>summary{color:#214d40;font-size:1.12rem}.actual-check[open]>summary{margin-bottom:12px}.actual-check .pane{padding:14px 0;margin:0;border:0;border-radius:0;border-top:1px solid #dce5dd}.pool{display:grid;grid-template-columns:minmax(130px,240px) 1fr;gap:8px 14px;align-items:end}.pool input{max-width:260px}.project{border-top:1px solid #e0e8e1;padding:10px 0;display:grid;grid-template-columns:minmax(130px,240px) minmax(190px,1fr) auto;align-items:end;gap:6px 12px}.project .delete{min-height:40px}.project-output{grid-column:1/-1;font-size:.9rem;color:#496055}.project-output:empty{display:none}.project:last-child{border-bottom:1px solid #e0e8e1}.budget-results{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px}.budget-results div{border-radius:9px;padding:10px;background:#edf3ee;overflow-wrap:anywhere}.budget-results strong{display:block;font-size:1.14rem}.budget-results small{color:inherit}.budget-results .lead{background:#245347;color:white}.budget-note{margin-top:8px;color:#476157;font-size:.9rem}.budget-note .badge{margin-right:7px}.more-rate{margin-top:18px}.more-rate .presets{margin-top:7px}.primary{background:#245347;color:white;border-color:#245347}@media(max-width:600px){.pool{grid-template-columns:1fr}.project{grid-template-columns:1fr auto}.project .presets{grid-column:1/-1;grid-row:2}.project .delete{grid-column:2;grid-row:1}.pool input{max-width:none}.budget-results{grid-template-columns:repeat(2,minmax(0,1fr))}}@media print{details.actual-check[open]{display:block}details.actual-check:not([open]),.budget-flow .presets,.delete,.more-rate{display:none}}
 </style></head><body><main>
-<header><div class="kicker">公共工具 · 年度财务自查</div><h1>基金会合规自查</h1><p class="scope">适用于社会组织评估为 3A 及以上、无公开募捐资格的基金会。慈善组织认定情况待核实，本页暂按<strong>非公募、非慈善组织基金会</strong>口径核对。已认定为慈善组织的基金会请另查适用规定。</p></header>
+<header><div class="kicker">公共工具 · 年度财务自查</div><h1>基金会合规自查</h1><p class="scope">适用于社会组织评估为 3A 及以上、无公开募捐资格的基金会。慈善组织认定情况待核实，本页暂按<strong>非公募、非慈善组织基金会</strong>口径核对。已认定为慈善组织的基金会请另查适用规定。先用资金池和项目金额做预算预检，需要时再用年度账表逐项核对。</p></header>
 <section class="pane rules" aria-labelledby="standards">
-<div class="row-head"><h2 id="standards">适用标准</h2><label class="year" for="year">检查年度 <select id="year"><option value="2026">2026 年</option><option value="2027">2027 年</option></select></label></div>
+<div class="row-head"><h2 id="standards">适用标准</h2><fieldset class="year presets" id="year-options"><legend>检查年度</legend><button type="button" data-year="2026" aria-pressed="true">2026 年</button><button type="button" data-year="2027" aria-pressed="false">2027 年</button></fieldset></div>
 <div class="grid"><article class="rule"><h3>年度公益支出下限</h3><strong>≥ 8%</strong><p id="publicBasis"></p><span id="publicLaw"></span></article>
 <article class="rule"><h3 id="capLabel">年度费用上限</h3><strong>≤ 10%</strong><p id="capBasis">占当年总支出</p><span id="capLaw"></span></article></div>
 <p class="tax"><strong>另外核查 · 公益性捐赠税前扣除资格</strong><br>无公开募捐资格口径：前两年分别核查公益慈善支出 <strong>≥ 8%</strong>、管理费 <strong>≤ 12%</strong>，另需有效的 3A 及以上评级等条件。这不是上方年度费用上限。<a href="https://www.mof.gov.cn/zcsjtsgb/gfxwj/202005/t20200513_3583799.htm" target="_blank" rel="noopener noreferrer">2020 年第 27 号公告第四条 <span aria-hidden="true">↗</span></a></p>
 </section>
-<section class="pane" aria-labelledby="facts"><h2 id="facts">填入报表中的 4 个金额</h2><p class="hint muted" id="amountHint">金额单位：元。按所选年度的会计口径填实际数，不填比例，不把预算或收到的捐赠额当作已发生的支出。</p>
+
+<div class="budget-flow">
+<section class="pane" aria-labelledby="budget-heading">
+<h2 id="budget-heading">01　资金池与项目</h2>
+<p class="hint muted">填实际可动用资金和拟支出的项目金额。资金池已预填 200 万元作为示例，点金额按钮或直接修改。</p>
+<div class="pool">
+<label for="pool">年度可用资金池（元）<input id="pool" value="2000000" inputmode="decimal" autocomplete="off"></label>
+<div class="presets" id="pool-options" role="group" aria-label="资金池快捷金额"><button type="button" data-pool="1000000" aria-pressed="false">100 万</button><button type="button" data-pool="2000000" aria-pressed="true">200 万</button><button type="button" data-pool="3000000" aria-pressed="false">300 万</button></div>
+</div>
+<h3 style="margin:16px 0 6px">项目捐赠 / 直接支出</h3>
+<p class="hint muted">填写每个项目计划对外捐赠或自营直接支出。不要填收到的捐赠，也不要把运营费重复计入。</p>
+<div id="projects"></div>
+<div class="tools"><button class="primary" id="add-project" type="button">＋ 添加项目</button><button id="plan-demo" type="button">试用示例</button><button id="plan-reset" type="button">恢复默认</button></div>
+<p id="plan-sample" class="example" hidden>已载入虚构项目。恢复默认可清空项目金额。</p>
+<details class="more-rate"><summary>项目运营费假设：<span id="rate-label">20%</span>（非法定比例）</summary>
+<p class="muted">仅用于预算，按项目总支出的比例倒推。能否计入公益支出需由财务按实际用途确认。</p>
+<div class="presets" id="rate-options" role="group" aria-label="内部运营费预算假设"><button type="button" data-rate="0" aria-pressed="false">不计</button><button type="button" data-rate="10" aria-pressed="false">10%</button><button type="button" data-rate="20" aria-pressed="true">20% · 默认</button></div>
+</details>
+</section>
+<section class="pane" aria-labelledby="plan-results">
+<h2 id="plan-results">02　预算预检</h2>
+<p id="plan-status" class="budget-note" role="status"></p>
+<div class="budget-results" id="plan-cards"></div>
+<p id="budgetApproval" class="budget-note"></p>
+<p class="budget-note">资金池不是公益支出比例的法定基数；各项目的理论运营费也不是已发生支出。正式核对可展开下方年度账表。</p>
+</section></div>
+<details class="pane actual-check"><summary>年度实际数自查（选填）</summary><section class="pane" aria-labelledby="facts"><h2 id="facts">填写年度实际金额</h2><p class="hint muted" id="amountHint">金额单位：元。按所选年度的会计口径填实际数，不填比例，不把预算或收到的捐赠额当作已发生的支出。</p>
 <p class="example" id="example" hidden>当前为虚构示例，请先清空再填真实数据。</p>
 <div class="grid amounts">
 <label for="base"><span id="baseLabel"></span><input id="base" inputmode="decimal" placeholder="元" autocomplete="off"></label>
@@ -31,13 +59,14 @@
 <section class="pane" aria-labelledby="results"><h2 id="results">逐项结果 <small id="reportYear"></small></h2>
 <div id="resultList"></div><p id="announcer" class="sr" aria-live="polite"></p>
 <div class="tools"><button id="copy" type="button" disabled>复制结果</button><button id="print" type="button" disabled>打印 / 存为 PDF</button></div><small id="copied" role="status"></small></section>
+</details>
 <details class="pane legal"><summary>合规依据与法规原文</summary>
 <ul><li><a href="https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/201912/t20191218_1266622.html" target="_blank" rel="noopener noreferrer">国务院令第 400 号《基金会管理条例》第 29 条 <span aria-hidden="true">↗</span></a>：本页用于核对 2026 年度。非公募基金会应按上一年基金余额核对公益事业支出 8% 下限；工资福利和行政办公支出合计按当年总支出的 10% 上限核对。</li>
 <li><a href="https://www.beijing.gov.cn/zhengce/gwywj/202611/t20261116_4947019.html" target="_blank" rel="noopener noreferrer">国务院令第 848 号修订后的《基金会管理条例》第 46 条 <span aria-hidden="true">↗</span></a>：2027 年 1 月 1 日施行。非慈善组织基金会公益活动支出以此前一年年末净资产或前三年年末净资产均值为基数，最低 8%；管理费用不高于本年总支出的 10%。基金会年末净资产另有成立时法定注册资金底线。</li>
 <li><a href="https://www.mof.gov.cn/zcsjtsgb/gfxwj/202005/t20200513_3583799.htm" target="_blank" rel="noopener noreferrer">财政部、税务总局、民政部公告 2020 年第 27 号第四条 <span aria-hidden="true">↗</span></a>：无公开募捐资格的社会组织，在资格确认前两个年度应逐年核查公益慈善支出占上一年末净资产（或前三年年末净资产均值）至少 8%，管理费用占当年总支出不高于 12%。还需核实评估有效期、非营利组织免税资格、审计报告等条件，并查正式名单。本页面不作资格认定。</li></ul></details>
 <section class="pane guide"><h2>使用说明</h2><ol>
 <li>先核对基金会身份和适用年度。2026 年使用上一年基金余额，不要用可用资金或净资产代填。</li>
-<li>从年度账表取数，请财务确认费用归类。项目运营费没有本工具可用的统一 20% 法定比例；不按假设费用补足实际公益支出。</li>
+<li>预算预检只需填资金池和项目金额。项目运营费默认按内部 20% 做情景估算，不是法规要求，也不能拿来补足实际公益支出。</li>
 <li>逐项看是否达到所选口径；资料不全或基数无法比较时，页面不判定达标。税前扣除资格需另外核查。</li></ol></section>
 <footer>仅作年度财务指标自查，不代替法律、税务或审计结论。金额仅在当前页面使用，不上传、不自动保存。</footer>
 </main><script>
@@ -63,7 +92,7 @@ let year=+new Intl.DateTimeFormat('en',{year:'numeric',timeZone:'Asia/Shanghai'}
 let isDemo=false,output=[];
 function setRule(){
   const future=year==='2027', rule=law[year];
-  el('year').value=year;
+  for(const b of el('year-options').querySelectorAll('button'))b.setAttribute('aria-pressed',String(b.dataset.year===year));
   el('publicBasis').textContent=future?'以上年末净资产或前三年年末净资产均值为基数':'以上一年基金余额为基数';
   el('baseLabel').textContent=rule.base;
   el('publicLabel').textContent=rule.pub;
@@ -126,9 +155,11 @@ function render(){
 }
 const vals=()=>ids.map(id=>el(id).value);
 function loadForm(data){ids.forEach((id,i)=>el(id).value=data?.values[i]??'');isDemo=data?.isDemo??false;el('additional').open=data?.open??false;}
-el('year').onchange=e=>{
+el('year-options').onclick=e=>{
+  const button=e.target.closest('button[data-year]');
+  if(!button||button.dataset.year===year)return;
   state[year]={values:vals(),isDemo,open:el('additional').open};
-  year=e.target.value;loadForm(state[year]);setRule();render();
+  year=button.dataset.year;loadForm(state[year]);setRule();render();renderPlan();
 };
 el('demo').onclick=()=>{loadForm({values:year==='2026'?['1000000','95000','125000','13000']:['1000000','95000','125000','13000','','2050000','2000000'],isDemo:true,open:year==='2027'});render();};
 el('clear').onclick=()=>{loadForm(null);render();el('base').focus();};
@@ -140,4 +171,75 @@ el('copy').onclick=async()=>{
 };
 el('print').onclick=()=>window.print();
 setRule();render();
+
+let planRate=20, planSample=false;
+const nodes=()=>[...el('projects').children];
+function presetButtons(group,attribute,value){
+ for(const b of group.querySelectorAll('button'))b.setAttribute('aria-pressed',String(b.getAttribute(attribute)===String(value)));
+}
+function planRow(v='',focus=false){
+ const row=make('article','');row.className='project';
+ const label=make('label',''), title=make('span',''), input=make('input','');
+ title.className='project-title';input.inputMode='decimal';input.autocomplete='off';input.placeholder='元';input.value=v;
+ label.append(title,input);row.append(label);
+ const group=make('div','');group.className='presets';group.setAttribute('role','group');
+ for(const n of [3,5,10,20]){
+  const b=make('button',n+' 万');b.type='button';b.dataset.project=String(n*10000);
+  b.onclick=()=>{input.value=b.dataset.project;renderPlan();};group.append(b);
+ }
+ const del=make('button','删除');del.type='button';del.className='delete';
+ del.onclick=()=>{const neighbor=row.nextElementSibling||row.previousElementSibling;row.remove();if(!nodes().length)planRow();renderPlan();(neighbor?.querySelector('input')||el('add-project')).focus();};
+ const out=make('p','');out.className='project-output';
+ row.append(group,del,out);el('projects').append(row);
+ input.oninput=renderPlan;
+ if(focus)input.focus();
+}
+function parsed(field){
+ try{const v=amount(field.value,false);field.removeAttribute('aria-invalid');return {v,invalid:false};}
+ catch{field.setAttribute('aria-invalid','true');return {v:null,invalid:true};}
+}
+const capPlan=(d,r)=>d*r/(100n-r);
+function renderPlan(){
+ const pool=parsed(el('pool')); presetButtons(el('pool-options'),'data-pool',pool.v===null?'':pool.v/100n);
+ if(pool.v!==null&&pool.v%100n)presetButtons(el('pool-options'),'data-pool','');
+ el('rate-label').textContent=planRate+'%';presetButtons(el('rate-options'),'data-rate',planRate);
+ el('plan-sample').hidden=!planSample;
+ let any=false, invalid=pool.invalid, direct=0n, op=0n;
+ for(const [i,row] of nodes().entries()){
+  const input=row.querySelector('input'), label='项目 '+(i+1), group=row.querySelector('.presets');
+  row.querySelector('.project-title').textContent=label+'（元）';
+  row.querySelector('.delete').setAttribute('aria-label','删除'+label);
+  group.setAttribute('aria-label',label+'快捷金额');
+  const parsedRow=parsed(input), v=parsedRow.v, o=v===null?0n:capPlan(v,BigInt(planRate));
+  invalid ||= parsedRow.invalid;
+  if(v!==null){any=true;direct+=v;op+=o;}
+  presetButtons(group,'data-project',v!==null&&v%100n===0n?v/100n:'');
+  row.querySelector('.project-output').textContent=parsedRow.invalid?'请输入有效的非负金额，最多两位小数。':v===null?'':'预计运营费 '+money(o)+' · 含运营费 '+money(v+o);
+ }
+ el('plan-cards').replaceChildren();
+ const status=el('plan-status'), detail=el('budgetApproval');
+ detail.textContent='';
+ if(invalid){status.textContent='有金额格式不正确，请检查后再查看结果。';return;}
+ if(pool.v===null||!any){status.textContent='填资金池和至少一个项目金额，即可查看资金缺口与费用预留。';return;}
+ const subtotal=direct+op, max=capPlan(subtotal,10n), remaining=pool.v-subtotal, allowed=remaining<0n?0n:(max<remaining?max:remaining), total=subtotal+allowed;
+ const badge=make('span',remaining<0n?'资金不足':'资金覆盖');badge.className='badge '+(remaining<0n?'flag':'ok');
+ status.replaceChildren(badge,document.createTextNode(remaining<0n?'项目直接支出和预计运营费合计缺 '+money(-remaining)+'，暂不预留年度费用。':'资金池可覆盖所列项目与本次年度费用预留；这不是年度合规结论。'));
+ const expense=year==='2026'?'工资福利与行政办公费':'管理费';
+ const cards=[['项目直接支出',direct],['项目运营费估算',op],['可预留'+expense,allowed],['运营及年度费用合计',op+allowed],['计划总支出',total],[pool.v>=total?'资金池剩余':'资金池缺口',pool.v>=total?pool.v-total:total-pool.v]];
+ cards.forEach(([label,val],i)=>{const div=make('div','');if(i===5)div.className='lead';div.append(make('small',label),make('strong',money(val)));el('plan-cards').append(div);});
+ detail.textContent=expense+'理论预算上限 '+money(max)+'（仅在所列项目作为非该类费用、且无其他支出的情景下倒推）；可预留金额同时受资金池余额限制。不得当作已审批或法定可支付金额。';
+}
+el('pool').addEventListener('input',renderPlan);
+el('pool-options').onclick=e=>{const b=e.target.closest('button[data-pool]');if(b){el('pool').value=b.dataset.pool;renderPlan();}};
+el('rate-options').onclick=e=>{const b=e.target.closest('button[data-rate]');if(b){planRate=Number(b.dataset.rate);renderPlan();}};
+el('add-project').onclick=()=>{planRow('',true);renderPlan();};
+function resetPlan(example){
+ el('pool').value='2000000';planRate=20;planSample=example;
+ el('projects').replaceChildren();
+ for(const n of example?['70000','40000','20000']:[''])planRow(n);
+ renderPlan();
+}
+el('plan-reset').onclick=()=>resetPlan(false);
+el('plan-demo').onclick=()=>resetPlan(true);
+resetPlan(false);
 </script></body></html>
